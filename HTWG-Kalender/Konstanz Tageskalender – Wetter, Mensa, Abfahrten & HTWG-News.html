@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)https://agent-6b0e97107c8972dc9c8-%2Dchic-bublanina-27a010.netlify.app/ -->
+<html lang="de"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTWG Konstanz BWL – Wetter, Mensa, Abfahrten &amp; HTWG-News</title>
+  <meta name="description" content="Wochenkalender für Konstanz: Wetter, Seezeit-Speiseplan der Mensa HTWG, Bus- und Bahnabfahrten und aktuelle HTWG-Nachrichten für jeden Tag.">
+  <meta name="theme-color" content="#f3ede2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1724" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="https://agent-6b0e97107c8972dc9c8--chic-bublanina-27a010.netlify.app/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="https://agent-6b0e97107c8972dc9c8--chic-bublanina-27a010.netlify.app/kalender-icon.svg">
+  <link rel="apple-touch-icon" href="https://agent-6b0e97107c8972dc9c8--chic-bublanina-27a010.netlify.app/kalender-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/styles.css">
+</head>
+<body>
+  <a class="skip" href="https://agent-6b0e97107c8972dc9c8--chic-bublanina-27a010.netlify.app/#day">Zum Tagesinhalt springen</a>
+
+  <header class="masthead">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect x="3" y="5" width="26" height="24" rx="5"></rect><path d="M3 12h26"></path><path d="M10 2v6M22 2v6"></path><path d="M8 21c3-3 5 3 8 0s5 3 8 0" class="wave"></path></svg>
+      </span>
+      <div>
+        <p class="brand-kicker"> </p>
+        <h1 class="brand-title">HTWG Konstanz BWL </h1>
+      </div>
+    </div>
+    <div class="masthead-side">
+      <div class="live-clock" aria-live="off">
+        <span id="clock-time">11:35</span>
+        <span id="clock-weather" class="clock-weather"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg> 5°</span>
+      </div>
+      <a class="ghost-link" href="https://agent-6b0e97107c8972dc9c8--chic-bublanina-27a010.netlify.app/uhr" title="Bahnhofsuhr öffnen">Bahnhofsuhr ↗</a>
+    </div>
+  </header>
+
+  <nav class="week" aria-label="Woche wählen">
+    <div class="week-bar">
+      <button class="icon-btn" id="prev-week" aria-label="Vorherige Woche">‹</button>
+      <div class="week-label">
+        <span id="week-kw">KW 49</span>
+        <span id="week-range" class="muted">30. Nov. – 6. Dez. 2026</span>
+      </div>
+      <button class="icon-btn" id="next-week" aria-label="Nächste Woche">›</button>
+      <button class="pill-btn" id="today-btn">Heute</button>
+      <label class="date-jump">
+        <span class="sr-only">Datum wählen</span>
+        <input type="date" id="date-input">
+      </label>
+    </div>
+    <ol class="week-days" id="week-days" role="list"><li><button class="wd wd-past" data-date="2026-11-30" aria-pressed="false">
+      <span class="wd-marks"><i class="m-food" title="Speiseplan"></i></span>
+      <span class="wd-name">Mo</span>
+      <span class="wd-num">30</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud-dark" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-rain" d="M16 38l-2 6M24 38l-2 6M32 38l-2 6"></path></svg> 6° <span class="lo">2°</span></span>
+    </button></li><li><button class="wd wd-today" data-date="2026-12-01" aria-pressed="true">
+      <span class="wd-marks"><i class="m-food" title="Speiseplan"></i><i class="m-news" title="News"></i></span>
+      <span class="wd-name">Di</span>
+      <span class="wd-num">1</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud-dark" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-rain" d="M16 38l-2 6M24 38l-2 6M32 38l-2 6"></path></svg> 6° <span class="lo">3°</span></span>
+    </button></li><li><button class="wd" data-date="2026-12-02" aria-pressed="false">
+      <span class="wd-marks"><i class="m-food" title="Speiseplan"></i></span>
+      <span class="wd-name">Mi</span>
+      <span class="wd-num">2</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-fog" d="M8 40h32M12 45h24"></path></svg> 3° <span class="lo">0°</span></span>
+    </button></li><li><button class="wd" data-date="2026-12-03" aria-pressed="false">
+      <span class="wd-marks"><i class="m-food" title="Speiseplan"></i></span>
+      <span class="wd-name">Do</span>
+      <span class="wd-num">3</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-fog" d="M8 40h32M12 45h24"></path></svg> 3° <span class="lo">0°</span></span>
+    </button></li><li><button class="wd" data-date="2026-12-04" aria-pressed="false">
+      <span class="wd-marks"><i class="m-food" title="Speiseplan"></i></span>
+      <span class="wd-name">Fr</span>
+      <span class="wd-num">4</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-fog" d="M8 40h32M12 45h24"></path></svg> 2° <span class="lo">-1°</span></span>
+    </button></li><li><button class="wd wd-weekend" data-date="2026-12-05" aria-pressed="false">
+      <span class="wd-marks"></span>
+      <span class="wd-name">Sa</span>
+      <span class="wd-num">5</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-fog" d="M8 40h32M12 45h24"></path></svg> 0° <span class="lo">-2°</span></span>
+    </button></li><li><button class="wd wd-weekend" data-date="2026-12-06" aria-pressed="false">
+      <span class="wd-marks"></span>
+      <span class="wd-name">So</span>
+      <span class="wd-num">6</span>
+      <span class="wd-wx"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg> 0° <span class="lo">-1°</span></span>
+    </button></li></ol>
+  </nav>
+
+  <main id="day" class="day" tabindex="-1">
+    <section class="day-hero" aria-labelledby="day-title">
+      <div class="leaf" style="">
+        <span class="leaf-weekday" id="hero-weekday">Dienstag</span>
+        <span class="leaf-num" id="hero-num">1</span>
+        <span class="leaf-month" id="hero-month">Dezember 2026</span>
+      </div>
+      <div class="hero-text">
+        <h2 id="day-title" class="hero-title">Heute, Dienstag, 1. Dezember</h2>
+        <p class="hero-sub" id="hero-sub">Kalenderwoche 49 · Tag 335 des Jahres</p>
+        <ul class="hero-facts" id="hero-facts"><li>🌅 07:50 · 🌇 16:33</li></ul>
+      </div>
+    </section>
+
+    <div class="panels">
+      <!-- Weather -->
+      <section class="panel panel-weather" aria-labelledby="wx-h">
+        <header class="panel-head">
+          <h3 id="wx-h"><span class="dot dot-sky"></span>Wetter in Konstanz</h3>
+          <a class="src" href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>
+        </header>
+        <div id="weather-body" class="panel-body"><div class="wx-main"><div class="wx-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg></div><div>
+      <div class="wx-temp">5°<small>gefühlt 2°</small></div>
+      <div class="wx-desc">Bedeckt</div>
+      <div class="wx-note">Jetzt · Tageshoch 6°, Tief 3°</div></div></div>
+    <div class="wx-stats">
+      <div class="wx-stat"><span>Regen</span><b>0 mm · 0%</b></div>
+      <div class="wx-stat"><span>Wind</span><b>7 km/h</b></div>
+      <div class="wx-stat"><span>Feuchte</span><b>83 %</b></div>
+    </div>
+    <div class="wx-hours"><div class="wx-hour"><time>06:00</time><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud-dark" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path><path class="i-rain" d="M16 38l-2 6M24 38l-2 6M32 38l-2 6"></path></svg><b>5°</b><div class="rain"></div></div><div class="wx-hour"><time>09:00</time><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg><b>4°</b><div class="rain"></div></div><div class="wx-hour"><time>12:00</time><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="i-sun" cx="17" cy="15" r="7"></circle><path class="i-sunray" d="M17 3v3M5 15h3M8.5 6.5l2 2M25.5 6.5l-2 2"></path><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg><b>6°</b><div class="rain"></div></div><div class="wx-hour"><time>15:00</time><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg><b>6°</b><div class="rain"></div></div><div class="wx-hour"><time>18:00</time><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg><b>5°</b><div class="rain"></div></div><div class="wx-hour"><time>21:00</time><svg viewBox="0 0 48 48" aria-hidden="true"><path class="i-cloud" d="M14 34a8 8 0 0 1 1-16 11 11 0 0 1 21 3 7 7 0 0 1 0 13z"></path></svg><b>4°</b><div class="rain"></div></div></div></div>
+      </section>
+
+      <!-- Mensa -->
+      <section class="panel panel-mensa" aria-labelledby="mensa-h">
+        <header class="panel-head">
+          <h3 id="mensa-h"><span class="dot dot-food"></span>Speiseplan</h3>
+          <a class="src" id="mensa-src" href="https://seezeit.com/essen/speiseplaene/mensa-htwg/" target="_blank" rel="noopener">Seezeit</a>
+        </header>
+        <div class="toolbar">
+          <div class="seg" role="radiogroup" aria-label="Mensa">
+            <button role="radio" data-mensa="htwg" aria-checked="true">HTWG</button>
+            <button role="radio" data-mensa="giessberg" aria-checked="false">Uni Gießberg</button>
+          </div>
+          <div class="seg seg-small" role="radiogroup" aria-label="Ernährung">
+            <button role="radio" data-diet="all" aria-checked="true">Alle</button>
+            <button role="radio" data-diet="veg" aria-checked="false">Vegetarisch</button>
+            <button role="radio" data-diet="vegan" aria-checked="false">Vegan</button>
+          </div>
+          <label class="select">
+            <span class="sr-only">Preisgruppe</span>
+            <select id="price-group">
+              <option value="Studierende">Studierende</option>
+              <option value="Mitarbeiter">Mitarbeitende</option>
+              <option value="Gäste">Gäste</option>
+            </select>
+          </label>
+        </div>
+        <div id="mensa-body" class="panel-body"><ul class="meals"><li class="meal featured">
+      <span class="meal-cat">Seezeit-Teller</span>
+      <span class="meal-price">4,40 €</span>
+      <span class="meal-title">Chicken Nuggets mit Sweet Chili Sauce und Pommes frites dazu Rohkostsalat</span>
+      <span class="meal-tags"><span class="tag tag-Geflügel">Geflügel</span><span class="tag tag-allergen">Kennz.: 25a, 3, 34, 36</span></span></li><li class="meal ">
+      <span class="meal-cat">KombinierBar</span>
+      <span class="meal-price">2,20 €</span>
+      <span class="meal-title">Mediterrane Tomatenrolle mit Thymiansauce</span>
+      <span class="meal-tags"><span class="tag tag-vegan">vegan</span><span class="tag tag-allergen">Kennz.: 25a, 34, 33</span></span></li><li class="meal ">
+      <span class="meal-cat">Pasta</span>
+      <span class="meal-price">4,30 €</span>
+      <span class="meal-title">Bio-Pasta mit Putenbruststreifen und Hartkäse-Sahne-Sauce</span>
+      <span class="meal-tags"><span class="tag tag-Geflügel">Geflügel</span><span class="tag tag-allergen">Kennz.: 25a, 8, 31</span></span></li><li class="meal ">
+      <span class="meal-cat">Pasta vegetarisch</span>
+      <span class="meal-price">3,90 €</span>
+      <span class="meal-title">Bio-Pasta mit Provenzalische Tomatensauce</span>
+      <span class="meal-tags"><span class="tag tag-vegan">vegan</span><span class="tag tag-allergen">Kennz.: 25a, 2</span></span></li><li class="meal ">
+      <span class="meal-cat">kœriwerk®</span>
+      <span class="meal-price">2,90 €</span>
+      <span class="meal-title">[koeri]werk® Kalbs oder vegane Currywurst mit Sauce &amp; Pommes oder Baguette | Currywurst Sauce | Pommes Frites</span>
+      <span class="meal-tags"><span class="tag tag-Rind">Rind</span><span class="tag tag-vegan">vegan</span><span class="tag tag-allergen">Kennz.: 3, 33, 34, 25a</span></span></li></ul><p class="meal-group">Beilagen &amp; Dessert</p><ul class="meals"><li class="meal ">
+      <span class="meal-cat">Sättigungsbeilage</span>
+      <span class="meal-price">0,90 €</span>
+      <span class="meal-title">Rahmkartoffel</span>
+      <span class="meal-tags"><span class="tag tag-vegetarisch">vegetarisch</span><span class="tag tag-allergen">Kennz.: 28, 31</span></span></li><li class="meal ">
+      <span class="meal-cat">Sättigungsbeilage</span>
+      <span class="meal-price">0,90 €</span>
+      <span class="meal-title">Reis</span>
+      <span class="meal-tags"><span class="tag tag-vegan">vegan</span></span></li><li class="meal ">
+      <span class="meal-cat">Gemüsebeilage</span>
+      <span class="meal-price">0,90 €</span>
+      <span class="meal-title">Ratatouille</span>
+      <span class="meal-tags"><span class="tag tag-vegan">vegan</span><span class="tag tag-allergen">Kennz.: 2</span></span></li><li class="meal ">
+      <span class="meal-cat">Salatbeilage</span>
+      <span class="meal-price">0,90 €</span>
+      <span class="meal-title">Blattsalat mit dunklem Balsamicodressing</span>
+      <span class="meal-tags"><span class="tag tag-vegan">vegan</span><span class="tag tag-allergen">Kennz.: 1, 34, 36</span></span></li><li class="meal ">
+      <span class="meal-cat">Salatbeilage</span>
+      <span class="meal-price">0,90 €</span>
+      <span class="meal-title">Rohkostsalat</span>
+      <span class="meal-tags"><span class="tag tag-vegan">vegan</span><span class="tag tag-allergen">Kennz.: 3, 34, 36</span></span></li><li class="meal ">
+      <span class="meal-cat">Dessert</span>
+      <span class="meal-price">0,90 €</span>
+      <span class="meal-title">Naturjoghurt mit Himbeeren</span>
+      <span class="meal-tags"><span class="tag tag-vegetarisch">vegetarisch</span><span class="tag tag-allergen">Kennz.: 31</span></span></li></ul></div>
+      </section>
+
+      <!-- Departures -->
+      <section class="panel panel-transit" aria-labelledby="transit-h">
+        <header class="panel-head">
+          <h3 id="transit-h"><span class="dot dot-transit"></span>Bus &amp; Bahn</h3>
+          <a class="src" href="https://www.bwegt.de/" target="_blank" rel="noopener">bwegt</a>
+        </header>
+        <div class="toolbar toolbar-transit">
+          <label class="select select-wide">
+            <span class="sr-only">Haltestelle</span>
+            <select id="stop-select"><option value="de:08335:6554" selected="">Konstanz, Bahnhof</option><option value="de:08335:11839">Konstanz, Ellenrieder Gymnasium (HTWG)</option><option value="de:08335:12235">Konstanz, ZOB</option><option value="de:08335:6555">Konstanz, Petershausen Bahnhof</option><option value="de:08335:11925">Konstanz, Universität</option><option value="de:08335:11918">Konstanz, Sternenplatz</option></select>
+          </label>
+          <form class="stop-search" id="stop-search" role="search" autocomplete="off">
+            <label class="sr-only" for="stop-q">Haltestelle suchen</label>
+            <input id="stop-q" type="search" placeholder="Haltestelle suchen …" list="stop-suggestions">
+            <datalist id="stop-suggestions"></datalist>
+          </form>
+        </div>
+        <div class="toolbar">
+          <div class="seg seg-small" role="radiogroup" aria-label="Verkehrsmittel">
+            <button role="radio" data-mode="all" aria-checked="true">Alle</button>
+            <button role="radio" data-mode="train" aria-checked="false">Bahn</button>
+            <button role="radio" data-mode="bus" aria-checked="false">Bus</button>
+          </div>
+          <label class="time-pick">
+            <span>ab</span>
+            <input type="time" id="dep-time" step="300">
+          </label>
+          <button class="pill-btn pill-small" id="dep-now">Jetzt</button>
+        </div>
+        <div id="transit-body" class="panel-body board"><div class="board-head"><span>Zeit</span><span>Linie</span><span>Ziel</span><span style="text-align:right">Steig</span></div>
+        <div class="dep ">
+          <span class="dep-time">11:33</span>
+          <span class="dep-line bus">9</span>
+          <span class="dep-dest">Konstanz Universität<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:33</span>
+          <span class="dep-line bus">1</span>
+          <span class="dep-dest">Konstanz Staad/Autofähre<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:34</span>
+          <span class="dep-line bus">6</span>
+          <span class="dep-dest">Litzelstetten Zum Purren<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:35</span>
+          <span class="dep-line bus">3</span>
+          <span class="dep-dest">Konstanz Brandenburger Straße<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:38<span class="rt ok">pünktl.</span></span>
+          <span class="dep-line train">S14</span>
+          <span class="dep-dest">Kreuzlingen<small>S-Bahn</small></span>
+          <span class="dep-plat">2a</span></div><div class="dep ">
+          <span class="dep-time">11:39<span class="rt ok">pünktl.</span></span>
+          <span class="dep-line train">RE2</span>
+          <span class="dep-dest">Karlsruhe Hauptbahnhof<small>R-Bahn</small></span>
+          <span class="dep-plat">1a</span></div><div class="dep ">
+          <span class="dep-time">11:42</span>
+          <span class="dep-line bus">2</span>
+          <span class="dep-dest">Wollmatingen Radolfzeller Str.<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:43<span class="rt ok">pünktl.</span></span>
+          <span class="dep-line bus">700</span>
+          <span class="dep-dest">Ravensburg Bahnhof<small>Regionalbus</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:43</span>
+          <span class="dep-line bus">9</span>
+          <span class="dep-dest">Konstanz Universität<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:46</span>
+          <span class="dep-line bus">13</span>
+          <span class="dep-dest">Wallhausen Linzgaublick<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:49</span>
+          <span class="dep-line bus">6</span>
+          <span class="dep-dest">Wollmatingen Rathaus<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:49</span>
+          <span class="dep-line bus">12</span>
+          <span class="dep-dest">Wollmatingen Radolfzeller Str.<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:53</span>
+          <span class="dep-line bus">1</span>
+          <span class="dep-dest">Konstanz Staad/Autofähre<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:53</span>
+          <span class="dep-line bus">9</span>
+          <span class="dep-dest">Konstanz Universität<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:53</span>
+          <span class="dep-line train">S6</span>
+          <span class="dep-dest">Engen<small>S-Bahn</small></span>
+          <span class="dep-plat">3a</span></div><div class="dep ">
+          <span class="dep-time">11:54</span>
+          <span class="dep-line train">S14</span>
+          <span class="dep-dest">Weinfelden<small>S-Bahn</small></span>
+          <span class="dep-plat">3a</span></div><div class="dep ">
+          <span class="dep-time">11:55</span>
+          <span class="dep-line bus">3</span>
+          <span class="dep-dest">Konstanz Brandenburger Straße<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">11:56</span>
+          <span class="dep-line bus">908</span>
+          <span class="dep-dest">Landschlacht, Schulstrasse<small>Bus</small></span>
+          <span class="dep-plat"></span></div><div class="dep ">
+          <span class="dep-time">11:58<span class="rt ok">pünktl.</span></span>
+          <span class="dep-line bus">7394</span>
+          <span class="dep-dest">Friedrichshafen Hafenbahnhof<small>Regionalbus</small></span>
+          <span class="dep-plat">Bstg. 1</span></div><div class="dep ">
+          <span class="dep-time">12:00</span>
+          <span class="dep-line bus">4</span>
+          <span class="dep-dest">Dingelsdorf Ortsmitte<small>Stadtbus Konstanz</small></span>
+          <span class="dep-plat">Bstg. 1</span></div>
+        <div class="board-foot"><span>Konstanz, Bahnhof</span><span>Echtzeit, alle 60 s aktualisiert</span></div></div>
+      </section>
+
+      <!-- News -->
+      <section class="panel panel-news" aria-labelledby="news-h">
+        <header class="panel-head">
+          <h3 id="news-h"><span class="dot dot-news"></span>HTWG Aktuelles</h3>
+          <a class="src" href="https://www.htwg-konstanz.de/hochschule/presse/aktuelles/news" target="_blank" rel="noopener">htwg-konstanz.de</a>
+        </header>
+        <div id="news-body" class="panel-body"><ul class="news"><li class="news-item on-day"><a href="https://www.htwg-konstanz.de/aktuelles/news/forschungsprojekt-re-craft-erfasst-das-erfahrungswissen-im-bauhandwerk" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_pressemitteilung-re-craft_web_9015d8cee1.jpg" alt="Eine Hand setzt ein breites Eisen auf eine graue Steinplatte, deren Oberfläche mit feinen Rillen bearbeitet ist." loading="lazy">
+    <div><div class="news-meta">1. Dezember 2026<span class="badge">An diesem Tag</span></div>
+    <div class="news-title">Forschungsprojekt Re-CRAFT erfasst Erfahrungswissen im Bauhandwerk</div><div class="news-teaser">Wer lange mit Holz, Kalk oder Lehm arbeitet, weiß oft, was zu tun ist, ohne erklären zu können, wie sich das Material verhält, welche Lösung an einer Stelle hält, wann die übliche Regel nicht passt. Dieses Erfahrungswissen wollen die HTWG Hochschule…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/akademische-jahrfeier-htwg-ehrt-spitzenleistungen-in-studium-forschung-und-lehre" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_pm-akademische-jahrfeier-preistraeger_-alle-web_0fd7b06bf1.jpg" alt="Preisträgerinnen und Preisträger der Akademischen Jahrfeier 2026 der HTWG Hochschule Konstanz" loading="lazy">
+    <div><div class="news-meta">26. November 2026</div>
+    <div class="news-title">Akademische Jahrfeier: HTWG ehrt Spitzenleistungen in Studium, Forschung und Lehre</div><div class="news-teaser">Zahlreiche Gäste kamen am 24. November zur Akademischen Jahrfeier der HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung in den Alfred-Wachtel-Saal. Das Präsidium blickte auf das vergangene Akademische Jahr zurück und gab Einblicke in die…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/spark-mint-hub-konstanz-ev-startet-mit-kickoff-in-der-ihk" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_kickoff-spark-mint-hub_web_3212376f44.jpg" alt="Fünf Personen beim Bühnengespräch zum Kickoff von Spark MINT-Hub Konstanz e.V. vor einer Leinwand, davor das Publikum. Ein Mann spricht ins Mikrofon." loading="lazy">
+    <div><div class="news-meta">23. November 2026</div>
+    <div class="news-title">Spark MINT-Hub Konstanz e.V. startet mit Kickoff in der IHK</div><div class="news-teaser">Der neue Verein bündelt MINT-Angebote für Kinder und Jugendliche in der Region. Das erste Projekt ist die Spielreihe „Level Up“, die am 4. Dezember an der HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung startet.</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/beste-promotion-des-jahrgangs-universitaet-sevilla-zeichnet-schlafforschung-aus-dem-htwg-labor-aus" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_Auszeichnung_Dr._Maksym_Gaiduk_Schlafforschung_HTWG_web_8b1a5f6776.jpg" alt="Dr. Maksym Gaiduk hält die Urkunde bei der Preisverleihung an der Universität Sevilla in die Kamera" loading="lazy">
+    <div><div class="news-meta">16. November 2026</div>
+    <div class="news-title">Beste Promotion des Jahrgangs: Universität Sevilla zeichnet Schlafforschung aus dem HTWG-Labor aus</div><div class="news-teaser">Dr. Maksym Gaiduk hat seine Doktorarbeit zur KI-gestützten Schlafanalyse größtenteils im Ubiquitous Computing Lab der HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung geschrieben. Nun wurde er von der Universität Sevilla (Spanien) mit…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/senat-begruesst-neue-studentische-mitglieder-1" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_senat_wintersemester_2025_26_web_ab35f5ec06.jpg" alt="Eine Gruppe Personen steht auf einer Treppe hintereinander aufgereiht und lächelt in die Kamera" loading="lazy">
+    <div><div class="news-meta">11. November 2026</div>
+    <div class="news-title">Senat begrüßt neue studentische Mitglieder</div><div class="news-teaser">Am 13. Oktober kam der Senat der HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung zu seiner ersten Sitzung im Wintersemester 2026/27 zusammen, erstmalig unter der Leitung von Prof. Dr. Gunnar Schubert als Präsident. Sechs neue…</div></div></a></li><li class="news-item "><a href="https://bzi-netzwerk.com/bodensee-summit-digital-2026-innovation-gemeinsam-gestalten/" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_Slider_Summit_2026_af3dd50117.png" alt="Collage mit mehreren Bildern vom BODENSEE SUMMIT digital 2026" loading="lazy">
+    <div><div class="news-meta">9. November 2026</div>
+    <div class="news-title">BODENSEE SUMMIT digital 2026: Wie aus Ideen Veränderung wird</div><div class="news-teaser">Am 21. Oktober fand wieder der BODENSEE SUMMIT digital an der HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung statt. Bei der Innovationskonferenz vom Bodenseezentrum Innovation (BZI) und dem Institut für Strategische Innovation und…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/htwg-und-alexander-von-humboldt-gymnasium-besiegeln-jahrelange-zusammenarbeit" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_kooperation-htwg-humboldt-gymnasium_web_b9791430d0.jpg" alt="Vertreter*innen der HTWG und des Alexander-von-Humboldt-Gymnasiums mit der unterzeichneten Kooperationsvereinbarung, zwei Männer sitzend am Tisch, vier Personen stehend dahinter, eine Frau mit Baby." loading="lazy">
+    <div><div class="news-meta">29. Oktober 2026</div>
+    <div class="news-title">HTWG und Alexander-von-Humboldt-Gymnasium besiegeln jahrelange Zusammenarbeit</div><div class="news-teaser">Die HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung und das Alexander-von-Humboldt-Gymnasium Konstanz haben am 13. Oktober 2026 einen Kooperationsvertrag unterzeichnet. Damit schreiben die beiden Institutionen, die nur wenige Gehminuten…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/neuerscheinung-was-tun-wenn-alles-wankt" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_buchveroeffentlichung-yalcin-was-tun-wenn-alles-wankt-htwg_web_499540096b.jpg" alt="Ein Mann sitzt mit einem Buch in der Hand auf einer Bank, es ist herbstlich, im Hintergrund sieht man einen See" loading="lazy">
+    <div><div class="news-meta">19. Oktober 2026</div>
+    <div class="news-title">Neuerscheinung: Was tun, wenn alles wankt?</div><div class="news-teaser">Wie können wir Veränderungen gestalten, deren Folgen sich noch nicht vollständig absehen lassen? In seinem neuen Buch „Was tun, wenn alles wankt? Karl Poppers Antwort auf eine Welt im Umbruch“ verbindet Prof. Dr. Erdal Yalcin von der HTWG Hochschule…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/htwg-feiert-amtsuebergabe-an-gunnar-schubert-und-verabschiedet-sabine-rein" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_HTWG_Amtsuebergabe_byPhilippUricher_0300_web_3044067a56.jpg" alt="Eine Frau und ein Mann blicken lächelnd in die Kamera, sie halten ein Newton-Pendel und einen überdimensionierten Schlüssle mit &quot;HTWG&quot;-Anhänger in der Hand" loading="lazy">
+    <div><div class="news-meta">14. Oktober 2026</div>
+    <div class="news-title">HTWG feiert Amtsübergabe an Gunnar Schubert und verabschiedet Sabine Rein</div><div class="news-teaser">Am 12. Oktober 2026 hat die HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung die Amtsübergabe von Prof. Dr. Sabine Rein an Prof. Dr. Gunnar Schubert gefeiert. Schubert leitet die Hochschule seit dem 28. September. Mehr als 200 Gäste aus…</div></div></a></li><li class="news-item "><a href="https://www.htwg-konstanz.de/aktuelles/news/hochschule-konstanz-begruesst-rund-900-erstsemester" target="_blank" rel="noopener">
+    <img src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/csm_semesterstart-wintersemester-2026_27_web_1f476456c9.jpg" alt="Hinterköpfe junger Menschen in einer Aula, vorne spricht ein Mann im Anzug." loading="lazy">
+    <div><div class="news-meta">6. Oktober 2026</div>
+    <div class="news-title">Hochschule Konstanz begrüßt rund 900 Erstsemester</div><div class="news-teaser">Am 1. Oktober hat das Wintersemester 2026/27 an der HTWG Hochschule Konstanz – Technik, Wirtschaft und Gestaltung begonnen. Die Zahl der Erstsemester ist im Vergleich zu den Vorjahren gestiegen: Rund 900 Studierende nehmen ihr Bachelor- oder…</div></div></a></li></ul></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p>Daten: Open-Meteo · Seezeit Studierendenwerk Bodensee · bwegt / EFA Baden-Württemberg · HTWG Konstanz. Alle Angaben ohne Gewähr.</p>
+    <p class="muted">Tipp: Mit den Pfeiltasten ← → wechselst du den Tag.</p>
+  </footer>
+
+  <script src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/app.js.Download" type="module"></script>
+
+
+<script async="" src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/ar" data-netlify-deploy-id="6b0e98ea595cd3d491936f7a" data-netlify-site-id="e7122de8-8361-4277-882a-c41a60779f6f" data-agent-runner-id="6b0e97107c8972dc9c8d8136"></script>
+<script async="" src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/hud" data-nf-variant="owner-private" data-netlify-site-id="e7122de8-8361-4277-882a-c41a60779f6f" data-app-host="app.netlify.com"></script>
+<iframe id="nl-hud-frame" title="Netlify" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 573px; height: 78px; clip-path: path(&quot;M 3 3 H 560 V 65 H 3 Z&quot;);" data-nl-ready="1" src="./Konstanz Tageskalender – Wetter, Mensa, Abfahrten &amp; HTWG-News_files/saved_resource.html"></iframe></body></html>
